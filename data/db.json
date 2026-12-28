@@ -1,0 +1,446 @@
+{
+  "users": [
+    {
+      "id": "0970f57b-3966-405f-a18b-aeaa400ba5f4",
+      "name": "Sari Anindya",
+      "email": "demo@psikotesdiri.id",
+      "passwordHash": "scrypt:d9c6c668e033ffb3b0c557f785f95a7c:d7dd08b3acbad349b4a3541c993775abf5ca8b45495bedeff761bf879bb2c4511adc75097a5fcdf7cabd469edc6cd902cd212551645c35b1912975ad4981d7d7",
+      "createdAt": "2026-06-11T03:00:00.000Z"
+    }
+  ],
+  "results": [
+    {
+      "id": "0fba1e3c-ae43-4c28-9fba-0dfd1e70725f",
+      "ref": "PSK-JPYUVG",
+      "userId": "0970f57b-3966-405f-a18b-aeaa400ba5f4",
+      "testSlug": "tingkat-stres",
+      "testTitle": "Tes Tingkat Stres",
+      "anonymous": false,
+      "displayName": "Sari Anindya",
+      "answersEnc": "v1:Agl73yRXgReMfpPk:UtLXsfn1NnpQqWhRYIayBA:tBOccZCvKUrKUoRfECSgnt_s9DdasNb0bVIg_z2A7c4KNOXlnZqT1Jn3OFs_2Ek3orpxVrYRFguV4hFSCGthNoogC-NxfxMC",
+      "computed": {
+        "kind": "scale",
+        "headline": "Tingkat stresmu tinggi — saatnya melambat",
+        "subline": "Skor 36 dari 40 — kategori tinggi.",
+        "bandId": "tinggi",
+        "bandLabel": "Tinggi",
+        "tone": "alert",
+        "total": {
+          "score": 36,
+          "max": 40,
+          "percent": 90
+        },
+        "dimensions": []
+      },
+      "unlocked": false,
+      "createdAt": "2026-07-01T03:00:00.000Z"
+    },
+    {
+      "id": "f070df12-90ff-4324-b56c-e7683cff8e2e",
+      "ref": "PSK-UU5HQY",
+      "userId": "0970f57b-3966-405f-a18b-aeaa400ba5f4",
+      "testSlug": "kepribadian-big-five",
+      "testTitle": "Tes Kepribadian Big Five",
+      "anonymous": false,
+      "displayName": "Sari Anindya",
+      "answersEnc": "v1:4wBS5Fgt1HHaakuH:4YX_ndGNnnvt5n-28eranA:9dQleZ94IqouqnIY5h0dN7aiHLsePTh3J7lW_HnGDo0B_jBNfaVmiD8hbsYkjsVD0NgJmswOQlj5hYpmgLHHSJCfDETRgO4MBuPjStz5Xxw_ygZAfUqanY0kQgzxk9Lkcb401fi9_w3vNpXQsZXXHX2apJLjgfXFplZn7jeKmifLzVAMtEZrbkZ9pHchE-MQWITvmIdnOX4",
+      "computed": {
+        "kind": "profile",
+        "headline": "Pemimpi Empatik",
+        "subline": "Imajinatif, peka, dan hangat pada orang lain.",
+        "tone": "neutral",
+        "total": {
+          "score": 63,
+          "max": 100,
+          "percent": 63
+        },
+        "dimensions": [
+          {
+            "key": "O",
+            "label": "Keterbukaan",
+            "short": "Openness",
+            "score": 14,
+            "max": 16,
+            "percent": 88,
+            "level": "Tinggi"
+          },
+          {
+            "key": "C",
+            "label": "Keteraturan",
+            "short": "Conscientiousness",
+            "score": 10,
+            "max": 16,
+            "percent": 63,
+            "level": "Sedang"
+          },
+          {
+            "key": "E",
+            "label": "Ekstraversi",
+            "short": "Extraversion",
+            "score": 6,
+            "max": 16,
+            "percent": 38,
+            "level": "Sedang"
+          },
+          {
+            "key": "A",
+            "label": "Kehangatan",
+            "short": "Agreeableness",
+            "score": 13,
+            "max": 16,
+            "percent": 81,
+            "level": "Tinggi"
+          },
+          {
+            "key": "N",
+            "label": "Kepekaan emosi",
+            "short": "Neuroticism",
+            "score": 7,
+            "max": 16,
+            "percent": 44,
+            "level": "Sedang"
+          }
+        ],
+        "archetypeKey": "O+A"
+      },
+      "unlocked": true,
+      "createdAt": "2026-08-20T03:00:00.000Z"
+    },
+    {
+      "id": "2aefc2fb-96f4-45be-b8db-8955fbb0bca7",
+      "ref": "PSK-NXHY92",
+      "userId": "0970f57b-3966-405f-a18b-aeaa400ba5f4",
+      "testSlug": "burnout-kerja",
+      "testTitle": "Tes Burnout Kerja",
+      "anonymous": false,
+      "displayName": "Sari Anindya",
+      "answersEnc": "v1:2Z8r_fXwpsyx4Xgb:AVoaJc_taKag2SQ4pLaMTg:MAQ47UYz5Zs966h3RdeR3R6RGmHelb34HJhChLLjnrDdOdLfnGhupMas_17sZaTolAdBHzgXl6gILyyYVrpZqychZolr9Ah-jfAY1njzQqUInBHN54QMMg",
+      "computed": {
+        "kind": "scale",
+        "headline": "Kamu mungkin sedang mengalami burnout",
+        "subline": "Skor 38 dari 48 — kategori tinggi.",
+        "bandId": "tinggi",
+        "bandLabel": "Tinggi",
+        "tone": "alert",
+        "total": {
+          "score": 38,
+          "max": 48,
+          "percent": 79
+        },
+        "dimensions": [
+          {
+            "key": "EE",
+            "label": "Kelelahan emosional",
+            "short": "Emosi",
+            "score": 15,
+            "max": 16,
+            "percent": 94,
+            "level": "Tinggi"
+          },
+          {
+            "key": "DP",
+            "label": "Sinisme",
+            "short": "Sinisme",
+            "score": 12,
+            "max": 16,
+            "percent": 75,
+            "level": "Tinggi"
+          },
+          {
+            "key": "PA",
+            "label": "Efektivitas diri",
+            "short": "Efektivitas",
+            "score": 11,
+            "max": 16,
+            "percent": 69,
+            "level": "Tinggi"
+          }
+        ]
+      },
+      "unlocked": false,
+      "createdAt": "2026-09-11T03:00:00.000Z"
+    },
+    {
+      "id": "451408e6-65f3-46a2-9dda-0aefa1a7be04",
+      "ref": "PSK-248EBH",
+      "userId": "0970f57b-3966-405f-a18b-aeaa400ba5f4",
+      "testSlug": "tingkat-kecemasan",
+      "testTitle": "Tes Tingkat Kecemasan",
+      "anonymous": false,
+      "displayName": "Sari Anindya",
+      "answersEnc": "v1:A6qgEHa_pdna5YyF:8_E8DfqLFW9lXN9YQZWuww:ltSa31hMOOGCj3MGR_dLVfywAIxbsdMi3eTanjbgrI1Qj7fDF9D0gSVlwqa8Zs4etoI",
+      "computed": {
+        "kind": "scale",
+        "headline": "Kecemasanmu cukup mengganggu keseharian",
+        "subline": "Skor 12 dari 21 — kategori sedang.",
+        "bandId": "sedang",
+        "bandLabel": "Sedang",
+        "tone": "watch",
+        "total": {
+          "score": 12,
+          "max": 21,
+          "percent": 57
+        },
+        "dimensions": []
+      },
+      "unlocked": false,
+      "createdAt": "2026-09-27T03:00:00.000Z"
+    },
+    {
+      "id": "58dc20d2-31f7-49e9-9d42-c50e0ac1ebeb",
+      "ref": "PSK-X5F2K8",
+      "userId": "0970f57b-3966-405f-a18b-aeaa400ba5f4",
+      "testSlug": "tingkat-stres",
+      "testTitle": "Tes Tingkat Stres",
+      "anonymous": false,
+      "displayName": "Sari Anindya",
+      "answersEnc": "v1:L8SIbdKyhjFCtNer:gpT3oOHiwLKb-5bRLLDOcg:UpCGbqHwUjvlDSBdN9EBPVaDGLor83p3OeZpTu4f0q54YzzS1OFZFywHgzVPlRVw0XZNfH1GVkAbZaDutqt_AaAtD9FOZZhL",
+      "computed": {
+        "kind": "scale",
+        "headline": "Tingkat stresmu di zona waspada",
+        "subline": "Skor 26 dari 40 — kategori sedang.",
+        "bandId": "sedang",
+        "bandLabel": "Sedang",
+        "tone": "watch",
+        "total": {
+          "score": 26,
+          "max": 40,
+          "percent": 65
+        },
+        "dimensions": []
+      },
+      "unlocked": false,
+      "createdAt": "2026-08-30T03:00:00.000Z"
+    },
+    {
+      "id": "c4773acc-a3c1-4076-88ec-2a67ab4a99c9",
+      "ref": "PSK-CBYF92",
+      "userId": "0970f57b-3966-405f-a18b-aeaa400ba5f4",
+      "testSlug": "tingkat-stres",
+      "testTitle": "Tes Tingkat Stres",
+      "anonymous": false,
+      "displayName": "Sari Anindya",
+      "answersEnc": "v1:7gL0b0DSEFkY0XAb:GzAOv1sy8RRYVtPQKvM_cg:W_m-vdoumDfG0kEGO8RhO5pzzIqxCXLyf3trLr5uY80ge0_TAKXkbfb9QiBR3YgMQGga05eyj6eIagvTnePkHOoP6LVg3UpS",
+      "computed": {
+        "kind": "scale",
+        "headline": "Tingkat stresmu sedang di zona tenang",
+        "subline": "Skor 10 dari 40 — kategori rendah.",
+        "bandId": "rendah",
+        "bandLabel": "Rendah",
+        "tone": "calm",
+        "total": {
+          "score": 10,
+          "max": 40,
+          "percent": 25
+        },
+        "dimensions": []
+      },
+      "unlocked": true,
+      "createdAt": "2026-10-11T03:00:00.000Z"
+    },
+    {
+      "id": "f6e1df1c-6140-493d-b715-f1d38128b274",
+      "ref": "PSK-MTWYAF",
+      "userId": null,
+      "testSlug": "kepribadian-big-five",
+      "testTitle": "Tes Kepribadian Big Five",
+      "anonymous": false,
+      "displayName": "Tamu",
+      "answersEnc": "v1:1gxg3BnbINJMH0Ya:oc85sMh9H2xGPPEP8HCgNQ:C7NVlJYVnTQyulti7O1jlqd6umEhDaeIbLvaqqmlsDxgJwu-hOn3-dFPRztuBvyyd3EDkQUDZ_I3ioKUGZKNszkEBKo1nGd2PVn3BsJXi765bafFAx49MX4KVd_YAlUYp6VztTErJpGLhh3QDj_3K-cDG7miNNsTcr1xhTbYdnT6OtWCOHb0lge9KIjN9_EPqC9ZeJ3j5wA",
+      "computed": {
+        "kind": "profile",
+        "headline": "Penjelajah Sosial",
+        "subline": "Haus pengalaman baru dan senang membaginya dengan orang lain.",
+        "tone": "neutral",
+        "total": {
+          "score": 59,
+          "max": 100,
+          "percent": 59
+        },
+        "dimensions": [
+          {
+            "key": "O",
+            "label": "Keterbukaan",
+            "short": "Openness",
+            "score": 12,
+            "max": 16,
+            "percent": 75,
+            "level": "Tinggi"
+          },
+          {
+            "key": "C",
+            "label": "Keteraturan",
+            "short": "Conscientiousness",
+            "score": 8,
+            "max": 16,
+            "percent": 50,
+            "level": "Sedang"
+          },
+          {
+            "key": "E",
+            "label": "Ekstraversi",
+            "short": "Extraversion",
+            "score": 10,
+            "max": 16,
+            "percent": 63,
+            "level": "Sedang"
+          },
+          {
+            "key": "A",
+            "label": "Kehangatan",
+            "short": "Agreeableness",
+            "score": 9,
+            "max": 16,
+            "percent": 56,
+            "level": "Sedang"
+          },
+          {
+            "key": "N",
+            "label": "Kepekaan emosi",
+            "short": "Neuroticism",
+            "score": 8,
+            "max": 16,
+            "percent": 50,
+            "level": "Sedang"
+          }
+        ],
+        "archetypeKey": "O+E"
+      },
+      "unlocked": true,
+      "createdAt": "2026-10-29T11:48:59.216Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b7fc4bc7-234f-42b7-919a-3ec458574b4c",
+      "ref": "BKG-PX4TW2",
+      "userId": "0970f57b-3966-405f-a18b-aeaa400ba5f4",
+      "professionalSlug": "ratna-prameswari",
+      "professionalName": "Ratna Prameswari",
+      "date": "2026-11-01",
+      "time": "19:00",
+      "price": 275000,
+      "method": "QRIS",
+      "status": "confirmed",
+      "createdAt": "2026-10-27T03:00:00.000Z"
+    }
+  ],
+  "purchases": [
+    {
+      "id": "bbb05161-1bf2-4cf3-8436-f57322556c7f",
+      "ref": "PAY-CMZEZM",
+      "userId": "0970f57b-3966-405f-a18b-aeaa400ba5f4",
+      "kind": "session",
+      "refId": "ratna-prameswari",
+      "label": "Sesi konseling — Ratna Prameswari",
+      "amount": 275000,
+      "method": "QRIS",
+      "status": "paid",
+      "createdAt": "2026-10-27T03:00:00.000Z"
+    },
+    {
+      "id": "454b0d05-8489-463c-83aa-80c56ac6373d",
+      "ref": "PAY-H29TME",
+      "userId": null,
+      "kind": "report",
+      "refId": "f6e1df1c-6140-493d-b715-f1d38128b274",
+      "label": "Laporan lengkap — Tes Kepribadian Big Five",
+      "amount": 29000,
+      "method": "QRIS",
+      "status": "paid",
+      "createdAt": "2026-10-29T11:49:33.513Z"
+    }
+  ],
+  "topics": [
+    {
+      "id": "46a5cd1c-78d7-42c9-9a8a-395acfd00ae3",
+      "userId": null,
+      "authorName": "LangkahKecil",
+      "title": "Cara berhenti merasa bersalah saat istirahat?",
+      "body": "Belakangan ini tiap kali aku duduk santai tanpa ngapa-ngapain, muncul rasa bersalah kayak ada yang harusnya aku kerjain. Padahal badan udah capek banget. Ada yang pernah ngalamin? Gimana cara kalian ngatasinnya?",
+      "tag": "Self-care",
+      "likes": 24,
+      "createdAt": "2026-10-26T02:00:00.000Z",
+      "replies": [
+        {
+          "id": "d5565b8b-05d3-4ff0-b1f3-13ec7de3f7bf",
+          "userId": null,
+          "authorName": "TeduhSore",
+          "body": "Aku mulai dengan nganggep istirahat sebagai bagian dari pekerjaan itu sendiri. Kalau baterai habis, kerja juga ikut jelek. Jadi istirahat bukan hadiah, tapi kebutuhan.",
+          "createdAt": "2026-10-26T06:00:00.000Z"
+        },
+        {
+          "id": "a3d4f9ee-2133-485d-ab01-192f247e4cdb",
+          "userId": null,
+          "authorName": "KopiPagi",
+          "body": "Yang ngebantu aku: nulis tiga hal yang udah aku selesaiin hari itu sebelum istirahat. Jadi otak punya bukti kalau aku nggak 'males', cuma butuh jeda.",
+          "createdAt": "2026-10-27T03:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "f6ebc4bb-60d3-4be5-8e29-273f54f06e2e",
+      "userId": null,
+      "authorName": "Rani_22",
+      "title": "Quarter-life crisis: mulai dari mana ya?",
+      "body": "Umur 22, baru lulus, kerja pertama nggak sesuai ekspektasi. Temen-temen keliatan udah punya jalur masing-masing. Aku bingung mau lanjut di sini atau mulai dari nol. Ada yang punya cerita serupa?",
+      "tag": "Karier",
+      "likes": 38,
+      "createdAt": "2026-10-25T13:00:00.000Z",
+      "replies": [
+        {
+          "id": "fd9922b9-f386-4e89-90cd-afd3b5ccc9af",
+          "userId": null,
+          "authorName": "JalanPelan",
+          "body": "Aku dulu ganti arah di umur 25 dan ngerasa telat banget. Ternyata semua skill dari kerja sebelumnya tetap kepake. Nggak ada usaha yang bener-bener buang waktu.",
+          "createdAt": "2026-10-26T01:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "3c3ac638-0ed9-45dc-8413-72f482398388",
+      "userId": null,
+      "authorName": "GugupSelalu",
+      "title": "Aku sering panic sebelum presentasi",
+      "body": "Tiap mau presentasi, tangan gemeter dan suara jadi susah keluar. Udah coba latihan di depan cermin tapi tetep panic pas di depan orang. Ada teknik yang beneran membantu?",
+      "tag": "Akademik",
+      "likes": 17,
+      "createdAt": "2026-10-23T04:00:00.000Z",
+      "replies": [
+        {
+          "id": "363f35a2-b569-4719-823d-c46a9366cb9f",
+          "userId": null,
+          "authorName": "TenangBertahap",
+          "body": "Aku nyoba grounding 5-4-3-2-1 sebelum masuk ruangan. Nggak langsung hilang, tapi cukup bikin aku bisa mulai ngomong. Sisanya jadi lebih gampang.",
+          "createdAt": "2026-10-24T09:00:00.000Z"
+        },
+        {
+          "id": "08a9a9ce-4144-4dbf-aaf1-a09fb2e96845",
+          "userId": null,
+          "authorName": "LangkahKecil",
+          "body": "Latihan di depan satu orang yang aman dulu, bukan langsung di depan cermin. Buat aku, keberadaan orang yang beneran dengerin lebih mirip situasi aslinya.",
+          "createdAt": "2026-10-25T02:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "d325b439-a9ea-4a2e-bcdd-f8d9fe629b9b",
+      "userId": null,
+      "authorName": "MawarKelabu",
+      "title": "Hal kecil yang bantu banget waktu burnout",
+      "body": "Aku mau share: yang paling ngebantu aku bukan liburan panjang, tapi mutusin nggak buka laptop setelah jam 8 malam selama dua minggu. Kecil, tapi badan kerasa lebih punya ruang. Kalian punya versi kecilnya?",
+      "tag": "Self-care",
+      "likes": 41,
+      "createdAt": "2026-10-21T12:00:00.000Z",
+      "replies": [
+        {
+          "id": "2405c5b7-d10c-4f9f-b1e1-d11a63634c16",
+          "userId": null,
+          "authorName": "TeduhSore",
+          "body": "Aku mulai jalan pagi 15 menit tanpa headphones. Nggak produktif, nggak ada target. Ternyata itu yang bikin kepala lebih lega.",
+          "createdAt": "2026-10-22T00:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}

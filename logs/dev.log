@@ -1,0 +1,61 @@
+ 
+==== [03/11/2026 13:29:05,17] server mulai di port 3000 ==== 
+
+> psikotes-diri@0.1.0 dev
+> next dev -p 3000
+
+▲ Next.js 16.4.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.56.1:3000
+✓ Ready in 2.3s
+✓ Running next.config.ts took 1887ms
+⚠ Slow filesystem detected. The benchmark took 282ms. If \\?\D:\ONE\Website Psikolog\psikotes-diri\.next\dev is a network drive, consider moving it to a local folder.
+See more: https://nextjs.org/docs/app/guides/local-development
+
+○ Compiling / ...
+ GET / 200 in 619ms (next.js: 102ms, application-code: 517ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="id" className="fraunces_a...">
+                          <body
+                            className="flex min-h-full flex-col"
+-                           inmaintabuse="1"
+                          >
+                  ...
+ 
+ GET /konseling 200 in 39ms (next.js: 12ms, application-code: 27ms)
+ GET /konseling 200 in 17ms (next.js: 1.6ms, application-code: 16ms)
+ GET /tes 200 in 34ms (next.js: 8ms, application-code: 26ms)
+ GET /masuk 200 in 27ms (next.js: 7ms, application-code: 20ms)
+ GET /artikel 200 in 26ms (next.js: 7ms, application-code: 19ms)
+ GET /konseling 200 in 22ms (next.js: 1.7ms, application-code: 20ms)
+ GET /tes 200 in 27ms (next.js: 1.4ms, application-code: 25ms)
+ GET /tes/tingkat-stres 200 in 353ms (next.js: 323ms, application-code: 30ms)
+ GET /tes/tingkat-stres/mulai 200 in 335ms (next.js: 317ms, application-code: 18ms)
